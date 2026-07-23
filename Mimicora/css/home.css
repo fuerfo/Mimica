@@ -1,0 +1,179 @@
+.container{
+
+    width:min(900px,92vw);
+
+    margin:auto;
+
+    padding:60px 0;
+
+}
+
+header{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+header h1{
+
+    font-size:3rem;
+
+    font-weight:700;
+
+}
+
+header p{
+
+    margin-top:10px;
+
+    color:var(--text-secondary);
+
+}
+
+.card{
+
+    background:var(--surface);
+
+    border-radius:var(--radius);
+
+    padding:35px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.card h2{
+
+    margin-bottom:25px;
+
+}
+
+#categorias{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+
+    gap:14px;
+
+}
+
+.categoria{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    background:#252525;
+
+    padding:16px;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    border:2px solid transparent;
+
+}
+
+.categoria:hover{
+
+    background:var(--surface-hover);
+
+    transform:translateY(-2px);
+
+}
+
+.categoria.selecionada{
+
+    border-color:var(--pink);
+
+    background:rgba(255,45,141,.12);
+
+}
+
+.categoria input{
+
+    width:20px;
+
+    height:20px;
+
+    accent-color:var(--pink);
+
+}
+
+.contador{
+
+    margin-top:35px;
+
+    color:var(--text-secondary);
+
+    text-align:center;
+
+    font-size:1rem;
+
+}
+
+#btnJogar{
+
+    width:100%;
+
+    margin-top:25px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:var(--pink);
+
+    color:white;
+
+    padding:18px;
+
+    font-size:1.1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+#btnJogar:hover{
+
+    background:var(--pink-hover);
+
+    transform:translateY(-2px);
+
+}
+
+#btnJogar:disabled{
+
+    opacity:.45;
+
+    cursor:not-allowed;
+
+}
+
+@media(max-width:700px){
+
+header h1{
+
+font-size:2.2rem;
+
+}
+
+.card{
+
+padding:22px;
+
+}
+
+}
